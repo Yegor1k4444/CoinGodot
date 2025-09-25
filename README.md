@@ -1,2 +1,0 @@
-# CoinGodot
-testGame
