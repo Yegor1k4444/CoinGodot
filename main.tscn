@@ -2,7 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://bglsdj0mcfqed" path="res://player.tscn" id="1_ig7tw"]
 
-[node name="Node2D" type="Node2D"]
+[node name="Main" type="Node2D"]
 
-[node name="CharacterBody2D" parent="." instance=ExtResource("1_ig7tw")]
+[node name="Player" parent="." instance=ExtResource("1_ig7tw")]
 position = Vector2(60, 37)
