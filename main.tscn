@@ -22,5 +22,22 @@ autostart = true
 offset_right = 76.0
 offset_bottom = 23.0
 
+[node name="LabelGameOver" type="Label" parent="CanvasLayer"]
+visible = false
+offset_left = 534.0
+offset_top = 210.0
+offset_right = 639.0
+offset_bottom = 239.0
+text = "Game Over"
+
+[node name="Button" type="Button" parent="CanvasLayer"]
+visible = false
+offset_left = 544.0
+offset_top = 249.0
+offset_right = 609.0
+offset_bottom = 280.0
+text = "Restart"
+
 [connection signal="timeout" from="CoinTimer" to="." method="_on_coin_timer_timeout"]
 [connection signal="timeout" from="ObstacleTimer" to="." method="_on_obstacle_timer_timeout"]
+[connection signal="pressed" from="CanvasLayer/Button" to="." method="_on_button_pressed"]

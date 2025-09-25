@@ -19,3 +19,14 @@ func _on_obstacle_timer_timeout():
 func _on_coin_collected():
 	score += 1
 	$CanvasLayer/Label.text = "Score: " + str(score)
+
+func game_over():
+	$CoinTimer.stop()
+	$ObstacleTimer.stop()
+	$CanvasLayer/LabelGameOver.show()
+	$CanvasLayer/Button.show()
+
+
+func _on_button_pressed() -> void:
+	get_tree().reload_current_scene()
+	pass # Replace with function body.
