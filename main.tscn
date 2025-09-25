@@ -7,7 +7,7 @@
 script = ExtResource("1_0xm2m")
 
 [node name="Player" parent="." instance=ExtResource("1_ig7tw")]
-position = Vector2(60, 37)
+position = Vector2(67, 89)
 
 [node name="CoinTimer" type="Timer" parent="."]
 autostart = true
@@ -15,6 +15,12 @@ autostart = true
 [node name="ObstacleTimer" type="Timer" parent="."]
 wait_time = 2.0
 autostart = true
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="Label" type="Label" parent="CanvasLayer"]
+offset_right = 76.0
+offset_bottom = 23.0
 
 [connection signal="timeout" from="CoinTimer" to="." method="_on_coin_timer_timeout"]
 [connection signal="timeout" from="ObstacleTimer" to="." method="_on_obstacle_timer_timeout"]
